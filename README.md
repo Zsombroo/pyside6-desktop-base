@@ -5,6 +5,8 @@ with remembered geometry (QSettings), Hungarian/English UI translations with a
 Language menu, locked dependencies, quality checks, and executable builds for
 Linux and Windows (Windows via Docker, from a Linux host).
 
+![Main window of the running app, with the Language menu and the placeholder text](docs/images/screenshot.png)
+
 ## Starting a new project from this base
 
 1. In `pyproject.toml` set `[project] name` (executable name, QSettings folder)
