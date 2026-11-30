@@ -1,0 +1,10 @@
+# Allowlist: the Docker build context only gets what the Windows build needs
+# (docker/windows/Dockerfile). Venvs, build output, local data and .git stay out.
+*
+!app/
+!pyproject.toml
+!translations/*.ts
+!requirements/prod.txt
+!scripts/windows_version_info.py
+!docker/windows/icuuc_stub.c
+**/__pycache__

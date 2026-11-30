@@ -55,6 +55,7 @@ cover/
 # Translations
 *.mo
 *.pot
+*.qm
 
 # Django stuff:
 *.log
@@ -153,6 +154,7 @@ activemq-data/
 .env
 .envrc
 .venv
+.build-venv
 env/
 venv/
 ENV/
